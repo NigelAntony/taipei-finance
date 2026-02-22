@@ -1,0 +1,32 @@
+# ─── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+*.env
+
+# ─── Database (NEVER commit — contains private financial data) ─────────────────
+*.db
+*.sqlite
+*.sqlite3
+backend/data/
+
+# ─── Excel source files (contains personal financial data) ────────────────────
+*.xlsx
+*.xls
+*.xlsm
+~$*
+
+# ─── Node / Frontend ──────────────────────────────────────────────────────────
+node_modules/
+dist/
+.DS_Store
+*.local
+
+# ─── IDE ──────────────────────────────────────────────────────────────────────
+.vscode/settings.json
+.idea/
+*.swp
+*.swo

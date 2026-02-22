@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+/* ── Custom design tokens ───────────────────────────────────────────────── */
+@theme {
+  --color-brand-50:  #f0f9ff;
+  --color-brand-100: #e0f2fe;
+  --color-brand-500: #0ea5e9;
+  --color-brand-600: #0284c7;
+  --color-brand-700: #0369a1;
+
+  --color-positive: #10b981;   /* green — income, positive values */
+  --color-negative: #ef4444;   /* red   — expenses, negative values */
+  --color-neutral:  #6b7280;   /* grey  — transfers, neutral */
+
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* ── Base styles ────────────────────────────────────────────────────────── */
+body {
+  font-family: var(--font-sans);
+  background-color: #f8fafc;
+  color: #0f172a;
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ── Utility: currency display ─────────────────────────────────────────── */
+.amount-positive { color: var(--color-positive); }
+.amount-negative { color: var(--color-negative); }
+.amount-neutral  { color: var(--color-neutral); }
